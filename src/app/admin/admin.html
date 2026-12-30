@@ -1,0 +1,100 @@
+```html
+<div class="admin-layout">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- BRAND -->
+    <div class="brand">
+      <div class="brand-icon">W</div>
+      <span>WorkMate</span>
+    </div>
+
+    <p class="sidebar-label">ADMIN MENU</p>
+
+    <!-- NAVIGATION -->
+    <nav class="sidebar-menu">
+
+      <a routerLink="/admin/dashboard"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▦</span>
+        Overview
+      </a>
+
+      <a routerLink="/admin/review-jobs"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▤</span>
+        Review Jobs
+      </a>
+
+      <a routerLink="/admin/manage-users"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>♙</span>
+        Manage Users
+      </a>
+
+      <a routerLink="/admin/applications"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▣</span>
+        Handle Applications
+      </a>
+
+      <a routerLink="/admin/chats"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>☏</span>
+        Monitor Chats
+      </a>
+
+      <p class="sidebar-label report-label">ANALYTICS</p>
+
+      <a routerLink="/admin/view-reports"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▥</span>
+        View Reports
+      </a>
+
+      <a routerLink="/admin/generate-reports"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▧</span>
+        Generate Reports
+      </a>
+
+    </nav>
+
+    <!-- SIDEBAR BOTTOM -->
+    <div class="sidebar-bottom">
+
+      <div class="admin-profile">
+        <div class="admin-avatar">AD</div>
+        <div>
+          <strong>Administrator</strong>
+          <small>System Admin</small>
+        </div>
+      </div>
+
+      <a href="#" class="menu-item logout">
+        <span>↪</span>
+        Logout
+      </a>
+
+    </div>
+
+  </aside>
+
+
+  <!-- RIGHT SIDE CONTENT -->
+  <main class="main-content">
+
+    <router-outlet></router-outlet>
+
+  </main>
+
+</div>
+```

@@ -1,0 +1,84 @@
+
+<div class="provider-layout">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">W</div>
+      <span>WorkMate</span>
+    </div>
+
+    <p class="sidebar-label">MAIN MENU</p>
+
+    <nav class="sidebar-menu">
+
+      <a routerLink="/provider/dashboard"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▦</span>
+        Overview
+      </a>
+
+      <a routerLink="/provider/postjob"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>＋</span>
+        Post a Job
+      </a>
+
+      <a routerLink="/provider/manage-jobs"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▤</span>
+        Manage My Jobs
+      </a>
+
+      <a routerLink="/provider/applications"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>▣</span>
+        View Applications
+      </a>
+
+      <a routerLink="/provider/messages"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>☏</span>
+        Messages
+      </a>
+
+      <p class="sidebar-label account-label">ACCOUNT</p>
+
+      <a routerLink="/provider/profile"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>♙</span>
+        My Profile
+      </a>
+
+      <a routerLink="/provider/notifications"
+         routerLinkActive="active"
+         class="menu-item">
+        <span>♧</span>
+        Notifications
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="#" class="menu-item logout">
+        <span>↪</span>
+        Logout
+      </a>
+    </div>
+
+  </aside>
+
+
+  <!-- RIGHT SIDE: CHILD COMPONENTS -->
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+</div>

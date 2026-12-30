@@ -1,0 +1,158 @@
+
+<div class="register-page">
+
+  <!-- Left Section -->
+  <section class="register-intro">
+
+    <a href="/" class="logo">
+      <span class="logo-icon">W</span>
+      <span>WorkMate</span>
+    </a>
+
+    <div class="intro-content">
+
+      <span class="eyebrow">JOIN THE COMMUNITY</span>
+
+      <h1>Start your next chapter with WorkMate.</h1>
+
+      <p>
+        Create your account and discover opportunities that
+        match your skills, interests, and goals.
+      </p>
+
+      <div class="benefits">
+
+        <div class="benefit-item">
+          <span class="check">✓</span>
+          Find flexible job opportunities
+        </div>
+
+        <div class="benefit-item">
+          <span class="check">✓</span>
+          Connect with trusted employers
+        </div>
+
+        <div class="benefit-item">
+          <span class="check">✓</span>
+          Manage your work in one place
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="intro-footer">
+      <span>© 2026 WorkMate</span>
+      <span>Opportunities for everyone.</span>
+    </div>
+
+  </section>
+
+
+  <!-- Right Registration Section -->
+  <section class="register-form-section">
+
+    <div class="form-container">
+
+      <div class="form-heading">
+
+        <span class="welcome-label">CREATE ACCOUNT</span>
+
+        <h2>Get started</h2>
+
+        <p>
+          Fill in your details to create your WorkMate account.
+        </p>
+
+      </div>
+
+
+      <form class="register-form">
+
+        <div class="input-group">
+          <label for="fullname">Full name</label>
+          <input
+            type="text"
+            id="fullname"
+            placeholder="Enter your full name"
+            required>
+        </div>
+
+
+        <div class="input-group">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required>
+        </div>
+
+
+        <div class="input-group">
+          <label for="phone">Phone number</label>
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Enter your phone number"
+            required>
+        </div>
+
+
+        <div class="input-group">
+          <label for="role">Register as</label>
+
+          <select id="role" required>
+            <option value="" disabled selected>Select your role</option>
+            <option value="job-seeker">Job Seeker</option>
+            <option value="job-provider">Job Provider</option>
+          </select>
+        </div>
+
+
+        <div class="input-row">
+
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Create password"
+              required>
+          </div>
+
+          <div class="input-group">
+            <label for="confirmPassword">Confirm password</label>
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Confirm password"
+              required>
+          </div>
+
+        </div>
+
+
+        <label class="terms">
+          <input type="checkbox" required>
+          <span>I agree to the terms and conditions.</span>
+        </label>
+
+
+        <button type="submit" class="register-button">
+          Create Account <span>→</span>
+        </button>
+
+
+        <div class="login-link">
+          Already have an account?
+          <a routerLink="/login">Sign in</a>
+        </div>
+
+      </form>
+
+    </div>
+
+  </section>
+
+</div>
